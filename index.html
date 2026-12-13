@@ -26,7 +26,7 @@ footer{text-align:center;color:#718096;padding:25px;border-top:1px solid var(--l
 </head>
 <body>
 <header><div class="top"><div class="brand">🔬 <span>عالم الخلية</span> | CELL WORLD</div></div>
-<div class="hero"><div><div class="tag" style="background:#ffffff20;color:white">بيئة تعلم إلكترونية تفاعلية</div><h1>اكتشف عالم الخلية<br><span style="color:#ffdc8c">ولا تحفظه فقط!</span></h1><p>قارن بين الخلية النباتية والحيوانية، واكتشف الفرق بين الجدار الخلوي والغشاء البلازمي، واربط كل عضيّة بوظيفتها من خلال النماذج والأنشطة.</p><button class="btn alt" onclick="show('instructions')">ابدأ الرحلة التعليمية ←</button></div>
+<div class="hero"><div><div class="tag" style="background:#ffffff20;color:white">بيئة تعلم إلكترونية تفاعلية</div><h1>اكتشف عالم الخلية<br><span style="color:#ffdc8c">ولا تحفظه فقط!</span></h1><p>قارن بين الخلية النباتية والحيوانية، واكتشف الفرق بين الجدار الخلوي والغشاء البلازمي، واربط كل عضيّة بوظيفتها من خلال النماذج والأنشطة.</p><button class="btn alt" onclick="show('goals')">ابدأ الرحلة التعليمية ←</button></div>
 <div class="hero-art"><svg viewBox="0 0 400 250" role="img" aria-label="رسم توضيحي لخلية"><ellipse cx="200" cy="125" rx="165" ry="95" fill="#9de0c2" stroke="#f3d47b" stroke-width="12"/><ellipse cx="200" cy="125" rx="150" ry="82" fill="#d5f5e7" stroke="#fff" stroke-width="4"/><circle cx="205" cy="120" r="34" fill="#9275c9"/><circle cx="205" cy="120" r="13" fill="#d7c6ff"/><g fill="#e9a65b"><ellipse cx="100" cy="95" rx="22" ry="11"/><ellipse cx="275" cy="160" rx="24" ry="12"/><ellipse cx="140" cy="165" rx="18" ry="9"/></g><g fill="#5aa6cc"><ellipse cx="270" cy="85" rx="17" ry="10"/><ellipse cx="115" cy="145" rx="14" ry="8"/></g><g fill="#68b978"><ellipse cx="160" cy="75" rx="20" ry="9"/><ellipse cx="310" cy="120" rx="17" ry="8"/></g></svg><div style="color:#e8ffff">كل جزء له شكل… ولكل شكل وظيفة</div></div></div></header>
 <main>
 <section id="home" class="section active">
@@ -37,17 +37,19 @@ footer{text-align:center;color:#718096;padding:25px;border-top:1px solid var(--l
 <div class="card"><div class="emoji">⚙️</div><h3>العضيات ووظائفها</h3><p>اربط اسم كل عضيّة بوظيفتها باستخدام بطاقات وأنشطة تفاعلية بدل الحفظ المجرد.</p></div>
 </div>
 <div class="notice"><b>المشكلة التعليمية المستهدفة:</b> الخلط بين الخلية النباتية والحيوانية، والخلط بين الجدار الخلوي والغشاء البلازمي، وحفظ أسماء العضيات دون فهم وظائفها؛ ويرتبط ذلك بصعوبة رؤية الخلية بالعين المجردة. <br><b>الحل داخل الموقع:</b> نماذج مرئية مكبرة، ومقارنة مباشرة، وشرح وظيفي، وأنشطة تطبيقية، وفيديوهات داعمة، واختبار قبلي وبعدي لقياس التحسن.</div>
-<div class="actions"><button class="btn" onclick="show('instructions')">ابدأ الرحلة التعليمية</button><button class="btn light" onclick="show('learn')">انتقل إلى الدروس</button></div>
+<div class="actions"><button class="btn" onclick="show('goals')">ابدأ الرحلة التعليمية</button><button class="btn light" onclick="show('learn')">انتقل إلى الدروس</button></div>
 </section>
 <section id="goals" class="section"><h2>الأهداف التعليمية</h2><p class="lead">بنهاية الرحلة التعليمية، يُتوقع أن يكون المتعلم قادرًا على تحقيق الأهداف التالية:</p><div class="card"><ol class="instruction-list">
 <li>أن يميز المتعلم بين الخلية النباتية والخلية الحيوانية بذكر ثلاث خصائص على الأقل.</li>
 <li>أن يحدد موقع الجدار الخلوي والغشاء البلازمي، ويفسر اختلاف وظيفتيهما.</li>
 <li>أن يربط ست عضيات خلوية على الأقل بوظائفها الصحيحة.</li>
 <li>أن يفسر كيف تساعد النماذج والصور المكبرة في فهم تركيب الخلية غير المرئية بالعين المجردة.</li>
-<li>أن يحقق تحسنًا في الاختبار البعدي مقارنة بنتيجة الاختبار القبلي.</li></ol></div><div class="notice">يمكنك الرجوع إلى هذه الصفحة في أي وقت من خلال زر «الأهداف» الموجود أسفل الموقع.</div></section>
-<section id="instructions" class="section"><h2>تعليمات الاختبار القبلي وخط سير الرحلة</h2><p class="lead">اقرأ التعليمات أولًا، ثم اتبع المسار بالترتيب حتى تصل إلى الاختبار البعدي.</p>
-<div class="path" aria-label="مسار التعلم"><div class="path-step active">1. التعليمات</div><div class="path-arrow">←</div><div class="path-step">2. الاختبار القبلي</div><div class="path-arrow">←</div><div class="path-step">3. المحتوى والأنشطة</div><div class="path-arrow">←</div><div class="path-step">4. الفيديوهات</div><div class="path-arrow">←</div><div class="path-step">5. الاختبار البعدي</div></div>
-<div class="card instructions-card"><h3>📋 تعليمات الاختبار القبلي</h3><ol class="instruction-list"><li>الاختبار القبلي يقيس معلوماتك السابقة عن الخلية، وليس اختبارًا للحكم على مستواك.</li><li>يتكون الاختبار من 10 أسئلة اختيار من متعدد.</li><li>اقرأ كل سؤال جيدًا، ثم اختر إجابة واحدة فقط.</li><li>حاول الإجابة بنفسك دون الرجوع إلى المحتوى التعليمي أو مصادر خارجية.</li><li>بعد الانتهاء اضغط «اعرض نتيجتي» لعرض الدرجة والتغذية الراجعة.</li><li>بعد ظهور النتيجة اضغط «ابدأ المحتوى التعليمي» للانتقال إلى الدروس.</li></ol><div class="notice">💡 لا تقلق من الدرجة في هذا الاختبار؛ الهدف معرفة نقطة البداية ومقارنة تقدمك بعد التعلم.</div><button class="btn alt" onclick="show('pre')">ابدأ الاختبار القبلي ←</button></div></section>
+<li>أن يحقق تحسنًا في الاختبار البعدي مقارنة بنتيجة الاختبار القبلي.</li></ol></div><div class="notice">يمكنك الرجوع إلى هذه الصفحة في أي وقت من خلال زر «الأهداف» الموجود أسفل الموقع.</div><div class="actions"><button class="btn alt" onclick="show('route')">التالي: خط سير الموقع ←</button></div></section>
+<section id="route" class="section"><h2>خط سير الموقع</h2><p class="lead">اتبع مراحل الرحلة التعليمية بالترتيب؛ ستبدأ بالاختبار القبلي، ثم تتعلم وتطبق، وتنتهي بالاختبار البعدي.</p>
+<div class="path" aria-label="مسار التعلم"><div class="path-step active">1. الأهداف</div><div class="path-arrow">←</div><div class="path-step active">2. خط سير الموقع</div><div class="path-arrow">←</div><div class="path-step">3. تعليمات الاختبار</div><div class="path-arrow">←</div><div class="path-step">4. الاختبار القبلي</div><div class="path-arrow">←</div><div class="path-step">5. الدروس والأنشطة</div><div class="path-arrow">←</div><div class="path-step">6. الفيديوهات</div><div class="path-arrow">←</div><div class="path-step">7. الاختبار البعدي</div></div>
+<div class="card"><h3>🧭 مراحل التعلم</h3><ol class="instruction-list"><li>التعرف على الأهداف التعليمية.</li><li>التعرف على خط سير الموقع ومراحله.</li><li>قراءة تعليمات الاختبار القبلي.</li><li>أداء الاختبار القبلي لقياس المعرفة السابقة.</li><li>دراسة الدروس وتنفيذ الأنشطة التفاعلية.</li><li>مشاهدة الفيديوهات الداعمة.</li><li>أداء الاختبار البعدي لقياس ما تم تعلمه.</li></ol><div class="actions"><button class="btn alt" onclick="show('instructions')">التالي: تعليمات الاختبار ←</button></div></div></section>
+<section id="instructions" class="section"><h2>تعليمات الاختبار القبلي</h2><p class="lead">اقرأ التعليمات التالية جيدًا قبل بدء الإجابة عن الأسئلة.</p>
+<div class="card instructions-card"><h3>📋 تعليمات الاختبار القبلي</h3><ol class="instruction-list"><li>الاختبار القبلي يقيس معلوماتك السابقة عن الخلية، وليس اختبارًا للحكم على مستواك.</li><li>يتكون الاختبار من 10 أسئلة اختيار من متعدد.</li><li>اقرأ كل سؤال جيدًا، ثم اختر إجابة واحدة فقط.</li><li>حاول الإجابة بنفسك دون الرجوع إلى المحتوى التعليمي أو مصادر خارجية.</li><li>بعد الانتهاء اضغط «اعرض نتيجتي» لعرض الدرجة والتغذية الراجعة.</li><li>بعد ظهور النتيجة اضغط «ابدأ المحتوى التعليمي» للانتقال إلى الدروس.</li></ol><div class="notice">💡 لا تقلق من الدرجة في هذا الاختبار؛ الهدف معرفة نقطة البداية ومقارنة تقدمك بعد التعلم.</div><button class="btn alt" onclick="show('pre')">ابدأ الاختبار ←</button></div><div class="actions"><button class="btn light" onclick="show('route')">→ السابق</button></div></section>
 <section id="pre" class="section"><h2>الاختبار القبلي</h2><p class="lead">أجب قبل دراسة المحتوى لقياس معرفتك السابقة. اختر إجابة واحدة لكل سؤال.</p><div class="progress"><span id="prebar"></span></div><div id="prequiz" class="quiz"></div><button class="btn" onclick="grade('pre')">اعرض نتيجتي</button><div id="preresult"></div></section>
 <section id="learn" class="section"><h2>الدرس الأول: الخلية النباتية 🌿</h2><p class="lead">في هذا الدرس ستتعرف على تركيب الخلية النباتية، وأجزائها المميزة، وكيف تساعدها هذه التراكيب على أداء وظائفها.</p>
 <div class="card"><h3>تمهيد: لماذا لا نرى الخلية بالعين المجردة؟</h3><p>معظم الخلايا صغيرة جدًا، لذلك نحتاج إلى المجهر لرؤية تفاصيلها. تساعدنا الرسوم والنماذج المكبرة على تصور الأجزاء الداخلية وعلاقاتها. تذكر أن النموذج التعليمي تمثيل مبسط وليس صورة حقيقية بالحجم الطبيعي.</p>
@@ -61,6 +63,38 @@ footer{text-align:center;color:#718096;padding:25px;border-top:1px solid var(--l
 <div class="card" style="margin-top:16px"><h3>عضيات مشتركة في الخلية النباتية: الاسم + الوظيفة</h3><p>اضغط على البطاقات لتتعرف على وظيفة كل جزء، ثم نفّذ نشاط المطابقة.</p><div class="organelle-grid" id="orgcards"></div>
 <h3 style="margin-top:22px">نشاط: صِل العضيّة بوظيفتها</h3><div id="match"></div><button class="btn alt" onclick="checkMatch()">تحقق من الإجابات</button><div id="matchresult" class="feedback"></div></div>
 <div class="notice"><b>تحقق من فهمك:</b> إذا رأيت خلية لها جدار خلوي وبلاستيدات خضراء وفجوة عصارية كبيرة، فما نوعها؟ إنها خلية نباتية. تذكر أن الغشاء البلازمي يوجد أسفل الجدار الخلوي وينظم مرور المواد.</div>
+
+<div class="card" style="margin-top:16px">
+<h3>5. كيف تعمل أجزاء الخلية النباتية معًا؟</h3>
+<p>لا تعمل العضيات منفصلة؛ بل تتعاون لتبقى الخلية حية وتؤدي وظائفها:</p>
+<ol class="instruction-list">
+<li><b>البلاستيدات الخضراء:</b> تمتص الطاقة الضوئية وتستخدمها في البناء الضوئي لتكوين السكريات من الماء وثاني أكسيد الكربون، وينطلق الأكسجين.</li>
+<li><b>الميتوكوندريا:</b> تستخلص الطاقة من جزيئات الغذاء خلال التنفس الخلوي، وتحوّلها إلى صورة تستخدمها الخلية.</li>
+<li><b>النواة:</b> تحتوي معظم المعلومات الوراثية التي توجه أنشطة الخلية وصنع البروتينات.</li>
+<li><b>الريبوسومات:</b> تبني البروتينات وفق التعليمات الوراثية، وقد توجد حرة في السيتوبلازم أو مرتبطة بالشبكة الإندوبلازمية الخشنة.</li>
+<li><b>جهاز جولجي:</b> يعدّل بعض البروتينات والدهون ويعبئها ويوجهها إلى أماكن استخدامها.</li>
+<li><b>الفجوة العصارية المركزية:</b> تخزن الماء والمواد الذائبة، وتساعد في المحافظة على ضغط الامتلاء الذي يدعم الأنسجة النباتية.</li>
+</ol>
+<div class="notice"><b>مثال من الحياة:</b> تستخدم البلاستيدات الخضراء الطاقة الضوئية لصنع السكريات، ثم تستفيد الخلايا من هذه السكريات في عملياتها، ومنها التنفس الخلوي داخل الميتوكوندريا.</div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>6. صحّح المفهوم الخاطئ</h3>
+<p><b>العبارة:</b> «الجدار الخلوي هو الذي يتحكم في دخول وخروج المواد من الخلية النباتية».</p>
+<label class="option"><input type="radio" name="plantMis" value="yes"> نعم، العبارة صحيحة</label>
+<label class="option"><input type="radio" name="plantMis" value="no"> لا، الغشاء البلازمي هو الذي ينظم مرور المواد</label>
+<button class="btn alt" onclick="checkPlantMis()">تحقق من إجابتي</button>
+<div id="plantMisFeedback" class="feedback"></div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>7. خلاصة الدرس الأول</h3>
+<ul>
+<li>يوجد الجدار الخلوي خارج الغشاء البلازمي في الخلية النباتية.</li>
+<li>تحتوي الخلايا النباتية الخضراء التي تقوم بالبناء الضوئي على بلاستيدات خضراء؛ وليس بالضرورة أن تحتوي كل خلية نباتية عليها، مثل كثير من خلايا الجذور.</li>
+<li>تتميز كثير من الخلايا النباتية بفجوة عصارية مركزية كبيرة.</li>
+<li>تحتوي الخلية النباتية على عضيات مشتركة مع الخلية الحيوانية، مثل النواة والميتوكوندريا والريبوسومات.</li>
+</ul>
+</div>
+
 <div class="actions"><button class="btn alt" onclick="show('animal')">انتقل إلى الدرس الثاني: الخلية الحيوانية ←</button><button class="btn light" onclick="show('videos')">شاهد فيديوهات الدرس الأول</button></div>
 </section>
 <section id="animal" class="section"><h2>الدرس الثاني: الخلية الحيوانية 🐾</h2><p class="lead">في هذا الدرس ستتعرف على شكل الخلية الحيوانية وأجزائها، وتفهم أوجه التشابه والاختلاف بينها وبين الخلية النباتية.</p>
@@ -71,6 +105,47 @@ footer{text-align:center;color:#718096;padding:25px;border-top:1px solid var(--l
 <div class="card" style="margin-top:16px"><h3>3. ما الذي لا يوجد عادة في الخلية الحيوانية؟</h3><div class="compare"><div class="card animal"><h3>❌ لا يوجد جدار خلوي</h3><p>لذلك لا تمتلك الخلية الحيوانية الجدار الصلب الخارجي الموجود في الخلية النباتية، ويكون حدها الخارجي هو الغشاء البلازمي.</p></div><div class="card animal"><h3>❌ لا توجد بلاستيدات خضراء</h3><p>الخلايا الحيوانية لا تقوم بالبناء الضوئي؛ فهي تحصل على الغذاء من مصادره بدلًا من تصنيعه داخل البلاستيدات الخضراء.</p></div></div><div class="notice"><b>معلومة مهمة:</b> عدم وجود جدار خلوي لا يعني أن الخلية بلا حماية؛ فالغشاء البلازمي يحيط بها ويحافظ على بيئتها الداخلية وينظم مرور المواد.</div></div>
 <div class="card" style="margin-top:16px"><h3>4. قارن لتتأكد أنك فهمت</h3><div class="compare"><div class="card plant"><h3>🌿 النباتية</h3><ul><li>جدار خلوي وغشاء بلازمي.</li><li>بلاستيدات خضراء في الخلايا التي تقوم بالبناء الضوئي.</li><li>فجوة عصارية كبيرة غالبًا.</li><li>شكلها أكثر انتظامًا غالبًا.</li></ul></div><div class="card animal"><h3>🐾 الحيوانية</h3><ul><li>غشاء بلازمي دون جدار خلوي.</li><li>لا تحتوي على بلاستيدات خضراء.</li><li>فجوات أصغر عادة.</li><li>أشكالها متنوعة حسب الوظيفة.</li></ul></div></div><div class="notice"><b>أوجه التشابه:</b> الخليتان تحتويان على غشاء بلازمي وسيتوبلازم ونواة وعضيات مشتركة مثل الميتوكوندريا والريبوسومات.</div></div>
 <div class="card" style="margin-top:16px"><h3>نشاط سريع: اختر الإجابة الصحيحة</h3><p>أي تركيب يحيط بالخلية الحيوانية وينظم دخول المواد وخروجها؟</p><label class="option"><input type="radio" name="animalCheck" value="wall"> الجدار الخلوي</label><label class="option"><input type="radio" name="animalCheck" value="membrane"> الغشاء البلازمي</label><label class="option"><input type="radio" name="animalCheck" value="chloroplast"> البلاستيدة الخضراء</label><button class="btn alt" onclick="checkAnimal()">تحقق من إجابتي</button><div id="animalFeedback" class="feedback"></div></div>
+
+<div class="card" style="margin-top:16px">
+<h3>5. كيف تتعاون عضيات الخلية الحيوانية؟</h3>
+<ul class="instruction-list">
+<li><b>النواة:</b> تحتوي على DNA وتوجه كثيرًا من أنشطة الخلية.</li>
+<li><b>الريبوسومات:</b> تصنع البروتينات اللازمة لبناء مكونات الخلية وأداء وظائفها.</li>
+<li><b>الشبكة الإندوبلازمية الخشنة:</b> تحمل ريبوسومات وتشارك في تصنيع ومعالجة بروتينات معينة.</li>
+<li><b>الشبكة الإندوبلازمية الملساء:</b> تشارك في تصنيع الدهون، وإزالة سمية بعض المواد، وتخزين الكالسيوم في أنواع من الخلايا.</li>
+<li><b>جهاز جولجي:</b> يعدّل البروتينات والدهون ويوجهها داخل الخلية أو إلى خارجها.</li>
+<li><b>الميتوكوندريا:</b> تنتج معظم جزيئات ATP التي تستخدمها الخلية عبر التنفس الخلوي.</li>
+<li><b>الليسوسومات:</b> تحتوي على إنزيمات تساعد في هضم وإعادة تدوير بعض المواد والمكونات الخلوية.</li>
+</ul>
+<div class="notice"><b>تطبيق:</b> تحتاج الخلية العضلية إلى طاقة كبيرة للانقباض؛ لذلك تحتوي عادة على أعداد كبيرة من الميتوكوندريا.</div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>6. لماذا تختلف أشكال الخلايا الحيوانية؟</h3>
+<p>شكل الخلية يرتبط بوظيفتها؛ فليست كل الخلايا الحيوانية متشابهة في الشكل أو الحجم.</p>
+<div class="grid">
+<div class="org"><div style="font-size:2rem">🧠</div><b>خلية عصبية</b><small>لها امتدادات تساعدها على نقل الإشارات العصبية.</small></div>
+<div class="org"><div style="font-size:2rem">💪</div><b>خلية عضلية</b><small>شكلها ممدود وتحتوي على تراكيب تساعدها على الانقباض.</small></div>
+<div class="org"><div style="font-size:2rem">🩸</div><b>خلية دم حمراء</b><small>شكلها قرصي مقعر من الجانبين ويساعدها على نقل الأكسجين.</small></div>
+</div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>7. صحّح المفهوم الخاطئ</h3>
+<p><b>العبارة:</b> «الخلية الحيوانية لا تحتوي على غشاء بلازمي لأنها لا تمتلك جدارًا خلويًا».</p>
+<label class="option"><input type="radio" name="animalMis" value="yes"> نعم، العبارة صحيحة</label>
+<label class="option"><input type="radio" name="animalMis" value="no"> لا، كل خلية حيوانية يحيط بها غشاء بلازمي</label>
+<button class="btn alt" onclick="checkAnimalMis()">تحقق من إجابتي</button>
+<div id="animalMisFeedback" class="feedback"></div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>8. خلاصة الدرس الثاني</h3>
+<ul>
+<li>الغشاء البلازمي يحيط بالخلية الحيوانية وينظم مرور المواد.</li>
+<li>لا تمتلك الخلايا الحيوانية جدارًا خلويًا أو بلاستيدات خضراء.</li>
+<li>تحتوي على نواة وسيتوبلازم وميتوكوندريا وريبوسومات وعضيات أخرى.</li>
+<li>تختلف أشكال الخلايا الحيوانية وفقًا لوظائفها المتخصصة.</li>
+</ul>
+</div>
+
 <div class="actions"><button class="btn light" onclick="show('learn')">← العودة للدرس الأول</button><button class="btn alt" onclick="show('videos')">شاهد فيديوهات الدرس الثاني</button><button class="btn" onclick="show('post')">انتقل للاختبار البعدي</button></div>
 </section>
 <section id="videos" class="section"><h2>مكتبة الفيديوهات التعليمية</h2><p class="lead">اختاري مجموعة الفيديوهات المرتبطة بالدرس الأول أو الدرس الثاني. شاهدي الفيديو ثم عودي إلى الدرس لتثبيت الفهم.</p><div class="actions"><button class="btn light" onclick="show('learn')">🌿 العودة للدرس الأول</button><button class="btn light" onclick="show('animal')">🐾 العودة للدرس الثاني</button></div><h3>فيديوهات الدرس الأول: الخلية النباتية 🌿</h3>
@@ -84,8 +159,9 @@ footer{text-align:center;color:#718096;padding:25px;border-top:1px solid var(--l
 </main>
 <div class="bottom-navigation" aria-label="التنقل بين صفحات الموقع">
 <button class="secondary" onclick="show('home')">⌂ الرئيسية</button>
-<button class="secondary" onclick="show('instructions')">📋 التعليمات</button>
 <button class="secondary" onclick="show('goals')">🎯 الأهداف</button>
+<button class="secondary" onclick="show('route')">🧭 خط السير</button>
+<button class="secondary" onclick="show('instructions')">📋 التعليمات</button>
 <button id="prevPage" onclick="movePage(-1)">→ السابق</button>
 <button id="nextPage" onclick="movePage(1)">التالي ←</button>
 </div>
@@ -113,10 +189,33 @@ const organelles=[
 ["الغشاء البلازمي","ينظم دخول المواد وخروجها من الخلية."],
 ["الجدار الخلوي","يوفر الدعامة والحماية للخلية النباتية."]
 ];
-const pageOrder=['home','instructions','goals','pre','learn','animal','videos','post'];
-function show(id){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});updatePageControls(id);}
-function updatePageControls(id){const i=pageOrder.indexOf(id);document.getElementById('prevPage').disabled=i<=0;document.getElementById('nextPage').disabled=i>=pageOrder.length-1;}
-function movePage(step){const active=document.querySelector('.section.active');const i=pageOrder.indexOf(active?.id);const next=pageOrder[i+step];if(next)show(next);}
+const pageOrder=['home','goals','route','instructions','pre','learn','animal','videos','post'];
+function show(id){
+  const target=document.getElementById(id);
+  if(!target || !target.classList.contains('section')) return;
+  document.querySelectorAll('.section').forEach(section=>section.classList.remove('active'));
+  target.classList.add('active');
+  updatePageControls(id);
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function updatePageControls(id){
+  const currentIndex=pageOrder.indexOf(id);
+  const previousButton=document.getElementById('prevPage');
+  const nextButton=document.getElementById('nextPage');
+  previousButton.disabled=currentIndex<=0;
+  nextButton.disabled=currentIndex<0 || currentIndex>=pageOrder.length-1;
+}
+function movePage(step){
+  const activeSection=document.querySelector('.section.active');
+  if(!activeSection) return;
+  const currentIndex=pageOrder.indexOf(activeSection.id);
+  const destination=pageOrder[currentIndex+step];
+  if(destination) show(destination);
+}
+
+function checkPlantMis(){const s=document.querySelector('input[name="plantMis"]:checked');const b=document.getElementById('plantMisFeedback');if(!s){b.textContent='اختاري إجابة أولًا.';b.className='feedback wrong';return;}if(s.value==='no'){b.textContent='✓ أحسنتِ! الغشاء البلازمي ينظم مرور المواد، أما الجدار الخلوي فيوفر الدعامة والحماية.';b.className='feedback correct';}else{b.textContent='راجعي الفرق: الجدار للدعامة والحماية، والغشاء لتنظيم مرور المواد.';b.className='feedback wrong';}}
+function checkAnimalMis(){const s=document.querySelector('input[name="animalMis"]:checked');const b=document.getElementById('animalMisFeedback');if(!s){b.textContent='اختاري إجابة أولًا.';b.className='feedback wrong';return;}if(s.value==='no'){b.textContent='✓ إجابة صحيحة! الغشاء البلازمي موجود في الخلايا النباتية والحيوانية، بينما الجدار الخلوي غير موجود في الخلية الحيوانية.';b.className='feedback correct';}else{b.textContent='حاولي مرة أخرى: الغشاء البلازمي موجود في كلتا الخليتين.';b.className='feedback wrong';}}
+
 function checkAnimal(){const selected=document.querySelector('input[name="animalCheck"]:checked');const box=document.getElementById('animalFeedback');if(!selected){box.textContent='اختاري إجابة أولًا.';box.className='feedback wrong';return;}if(selected.value==='membrane'){box.textContent='✓ إجابة صحيحة! الغشاء البلازمي يحيط بالخلية الحيوانية وينظم مرور المواد.';box.className='feedback correct';}else{box.textContent='حاولي مرة أخرى. تذكري أن الخلية الحيوانية لا تحتوي على جدار خلوي أو بلاستيدات خضراء.';box.className='feedback wrong';}}
 
 function renderQuiz(id){document.getElementById(id+'quiz').innerHTML=questions.map((q,i)=>`<div class="question" id="${id}q${i}"><p>${i+1}. ${q.q}</p>${q.o.map((v,j)=>`<label class="option"><input type="radio" name="${id}${i}" value="${j}">${v}</label>`).join('')}<div class="feedback" id="${id}f${i}"></div></div>`).join('');}
